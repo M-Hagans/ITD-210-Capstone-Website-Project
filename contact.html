@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Painz and Gainz</title>
+  <!-- 
+    CSS link (WHAT IT IS). 
+    Connects the HTML to the external style sheet (WHAT IT DOES). 
+    Keeps layout and design separate from the content (WHAT IT MEANS). 
+  -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 
+    Site header (WHAT IT IS)
+    Contains the logo and navigation menu (WHAT IT DOES)
+    Provides a consistent way to navigate the site (WHAT IT MEANS)
+  -->
+  <header class="site-header">
+    <div class="header-inner">
+      <!-- 
+       Logo container (WHAT IT IS) 
+       Links the logo image back to the home page (WHAT IT DOES)
+       Allows users to return home easily (WHAT IT MEANS)
+      -->
+      <a href="index.html" class="brand-container">
+        <img src="img/logo.svg" alt="Painz and Gainz Logo" width="40" height="40">
+        <span class="brand-text">Painz and Gainz</span>
+      </a>
+
+      <!-- 
+        Primary navigation (WHAT IT IS)
+        Lists links to all main pages (WHAT IT DOES)
+        Helps users find what they are looking for (WHAT IT MEANS)
+      -->
+      <nav id="primary-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <!-- 
+        Mobile menu toggle button (WHAT IT IS) 
+        Opens and closes the nav drawer on small screens (WHAT IT DOES)
+        Saves screen space on mobile devices (WHAT IT MEANS) 
+      -->
+      <button type="button" class="menu-toggle" id="menu-btn" 
+              aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 
+      Page hero section (WHAT IT IS)
+      Introduces the contact page with a title and intro (WHAT IT DOES)
+      Tells the user exactly where they are (WHAT IT MEANS)
+    -->
+    <section class="hero">
+      <h1>Contact Us</h1>
+      <p>Have questions about your fitness journey? Get in touch with us today.</p>
+    </section>
+
+    <!-- 
+      Contact form section (WHAT IT IS)
+      Collects user info and sends it to Formspree (WHAT IT DOES)
+      Provides a way for customers to communicate (WHAT IT MEANS)
+    -->
+    <section class="contact-section">
+      <div class="form-container">
+        <form action="https://formspree.io/f/mqpbkbwq" method="POST" enctype="multipart/form-data">
+          
+          <!-- 
+            Name field (WHAT IT IS). 
+            Allows user to enter their name (WHAT IT DOES).
+            Required so we know who is contacting us (WHAT IT MEANS).
+          -->
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" required>
+
+          <!-- 
+            Email field (WHAT IT IS).
+            Allows user to enter their email address (WHAT IT DOES).
+            Required and validated as an email for replies (WHAT IT MEANS).
+          -->
+          <label for="email">Your Email</label>
+          <input type="email" id="email" name="email" required>
+
+          <!-- 
+            Subject field (WHAT IT IS).
+            Allows user to enter a topic (WHAT IT DOES).
+            Optional, helps us organize the request (WHAT IT MEANS).
+          -->
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject">
+
+          <!-- 
+            Message field (WHAT IT IS).
+            Allows user to type their actual message (WHAT IT DOES).
+            Required and must be 10+ characters to avoid spam (WHAT IT MEANS).
+          -->
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" minlength="10" required></textarea>
+
+          <!-- 
+            File upload field (WHAT IT IS).
+            Lets users attach a file (WHAT IT DOES).
+            Allows users to send photos or documents (WHAT IT MEANS).
+          -->
+          <label for="upload">Attach a File (Optional)</label>
+          <input type="file" id="upload" name="upload">
+
+          <!-- 
+            Submit button (WHAT IT IS). 
+            Sends the form data to the Formspree endpoint (WHAT IT DOES). 
+            Final step to complete the request (WHAT IT MEANS).
+          -->
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 
+      Contact details section (WHAT IT IS).
+      Provides direct ways to contact the gym (WHAT IT DOES).
+      Gives options for faster communication (WHAT IT MEANS).
+    -->
+    <section class="details-section">
+      <div class="details-container">
+        <h3>Other Ways to Reach Us</h3>
+        
+        <!-- 
+          Email link (WHAT IT IS).
+          what it does: opens the user's email app with the gym email (WHAT IT DOES).
+          what it means: a direct professional contact method (WHAT IT MEANS).
+        -->
+        <p>
+          <strong>Email:</strong> 
+          <a href="mailto:mdh2963@email.vccs.edu">mdh2963@email.vccs.edu</a>
+        </p>
+
+        <!-- 
+          Phone link (WHAT IT IS).
+          what it does: allows mobile users to call the gym directly (WHAT IT DOES).
+          what it means: a direct immediate contact method (WHAT IT MEANS).
+        -->
+        <p>
+          <strong>Phone:</strong> 
+          <a href="tel:+12813308004"> 281-330-8004</a>
+        </p>
+
+        <!-- 
+          Address element (WHAT IT IS).
+          what it does: specifies the physical location of the gym (WHAT IT DOES).
+          what it means: helps people visit the facility (WHAT IT MEANS).
+        -->
+        <address>
+          <strong>Location:</strong><br>
+          218 Muscle Street<br>
+          Lynchburg, VA 24501<br>
+        </address>
+      </div>
+    </section>
+  </main>
+
+  <!-- 
+    Site footer (WHAT IT IS).
+    Shows copyright and site info (WHAT IT DOES).
+    Indicates the end of the page content (WHAT IT MEANS).
+  -->
+  <footer class="site-footer">
+    <div class="footer-inner" style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 10px;">
+      <p>&copy; 2026 Painz and Gainz Gym. All rights reserved.</p>
+      <!-- 
+        what it is: contact summary. 
+        what it does: shows email and phone in footer. 
+        what it means: lets users reach out without leaving the page. 
+      -->
+      <p style="font-size: 0.9rem; opacity: 0.8;">
+        Email: <a href="mailto:mdh2963@email.vccs.edu" style="color: #fff;">mdh2963@email.vccs.edu</a> | 
+        Phone: <a href="tel:+12813308004" style="color: #fff;">(281) 330-8004</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- 
+    External JavaScript (WHAT IT IS).
+    Handles the mobile navigation logic (WHAT IT DOES).
+    Adds interactivity to the site header (WHAT IT MEANS).
+  -->
+  <script src="js/script.js"></script>
+</body>
+</html>
