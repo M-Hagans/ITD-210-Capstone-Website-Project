@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Painz and Gainz</title>
+  <!-- Link to CSS (WHAT IT IS). 
+       Connects HTML to the style sheet (WHAT IT DOES). 
+       Keeps layout separate from content (WHAT IT MEANS). -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header (WHAT IT IS). 
+       Top part of the page (WHAT IT DOES). 
+       Holds the logo and links (WHAT IT MEANS). -->
+  <header class="site-header">
+    <div class="header-inner">
+      <!-- Logo (WHAT IT IS). 
+           Hand drawn SVG logo (WHAT IT DOES). 
+           Shows the brand image (WHAT IT MEANS). -->
+      <a href="index.html" class="brand-container">
+        <img src="img/logo.svg" alt="Painz and Gainz Logo" width="40" height="40">
+        <span class="brand-text">Painz and Gainz</span>
+      </a>
+
+      <!-- Navigation (WHAT IT IS). 
+           Link list (WHAT IT DOES). 
+           Lets users jump to pages (WHAT IT MEANS). -->
+      <nav id="primary-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <!-- Mobile Toggle (WHAT IT IS). 
+           Menu button for phones (WHAT IT DOES). 
+           Toggles the nav drawer (WHAT IT MEANS). -->
+      <button type="button" class="menu-toggle" id="menu-btn" 
+              aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Hero (WHAT IT IS). 
+         Introduction for the gallery (WHAT IT DOES). 
+         Welcomes users to the visual proof (WHAT IT MEANS). -->
+    <section class="hero" style="min-height: 40vh;">
+      <h1>Gallery</h1>
+      <p>Real shots of the grind. See our facility and the energy at Painz and Gainz.</p>
+    </section>
+
+    <!-- Photo Gallery (WHAT IT IS). 
+         CSS Grid of gym images (WHAT IT DOES). 
+         Shows the actual equipment and gym (WHAT IT MEANS). -->
+    <section class="gallery-grid">
+      <figure class="gallery-item">
+        <img src="img/Wide_shot_of_the_main_lifting_area_with_power_racks_and_plat.jpg" alt="Wide shot of the main lifting area with power racks and plates">
+        <figcaption>The Main Floor</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="img/A_close_up_of_a_heavy_barbell_loaded_on_a_squat_rack.jpg" alt="A close up of a heavy barbell loaded on a squat rack">
+        <figcaption>Squat Station</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="img/A_row_of_heavy_dumbbells_on_a_rubberized_floor.jpg" alt="A row of heavy dumbbells on a rubberized floor">
+        <figcaption>Dumbbell Area</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="img/Gym_member_performing_a_heavy_bench_press_with_a_spotter.jpg" alt="Gym member performing a heavy bench press with a spotter">
+        <figcaption>Chest Day</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="img/Row_of_treadmills_and_rowing_machines_facing_the_window.jpg" alt="Row of treadmills and rowing machines facing the window">
+        <figcaption>Cardio Zone</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="img/Interior_of_the_cedar_wood_sauna.jpg" alt="Interior of the cedar wood sauna">
+        <figcaption>Recovery Sauna</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="img/Various_cast_iron_kettlebells_on_the_turf_area.jpg"alt="Various cast iron kettlebells on the turf area">
+        <figcaption>Functional Training</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="img/_Painz_and_Gainz_welcome_desk_and_entrance_of_the_gym.jpg" alt="The Painz and Gainz welcome desk and entrance">
+        <figcaption>Check-in Desk</figcaption>
+      </figure>
+    </section>
+
+    <!-- Video Section (WHAT IT IS). 
+         Embedded video player (WHAT IT DOES). 
+         Shows a tour of the gym (WHAT IT MEANS). -->
+    <section class="media-section">
+      <h2 style="text-align:center">Take a Tour</h2>
+      <figure class="media-container">
+        <video id="gym-video" controls preload="metadata" width="100%" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.2);">
+          <source src="media/painz-and-gainz-gym.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+          <a href="media/painz_and_gainz_video.mp4">Download the video</a> instead.
+        </video>
+        <figcaption>
+          A short walkthrough of our facility and gear.
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- Audio Section (WHAT IT IS). 
+         Embedded audio player (WHAT IT DOES). 
+         Lets users hear the gym music (WHAT IT MEANS). -->
+    <section class="media-section">
+      <h2 style="text-align:center">Gym Hype Mix</h2>
+      <figure class="media-container">
+        <audio id="gym-audio" controls preload="metadata" style="width: 100%;">
+          <source src="media/painz-and-gainz.mp3" type="audio/mp3">
+          Your browser does not support the audio element.
+          <a href="media/painz-and-gainz.mp3">Download the audio</a> instead.
+        </audio>
+        <figcaption>
+          Pump up the volume and get motivated with our playlist! Here's a sample  
+        </figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <!-- Footer (WHAT IT IS). 
+       Bottom of the page (WHAT IT DOES). 
+       Contains copyright and basic info (WHAT IT MEANS). -->
+  <footer class="site-footer">
+    <div class="footer-inner" style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 10px;">
+      <p>&copy; 2026 Painz and Gainz Gym. All rights reserved.</p>
+      <!-- 
+        what it is: contact summary. 
+        what it does: shows email and phone in footer. 
+        what it means: lets users reach out without leaving the page. 
+      -->
+      <p style="font-size: 0.9rem; opacity: 0.8;">
+        Email: <a href="mailto:mdh2963@email.vccs.edu" style="color: #fff;">mdh2963@email.vccs.edu</a> | 
+        Phone: <a href="tel:+12813308004" style="color: #fff;">281-330-8004</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- JS (WHAT IT IS). 
+       Mobile menu logic (WHAT IT DOES). 
+       Makes the menu open and close (WHAT IT MEANS). -->
+  <script src="js/script.js"></script>
+</body>
+</html>

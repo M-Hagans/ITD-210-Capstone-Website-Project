@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services — Painz and Gainz</title>
+  <!-- 
+    CSS link (WHAT IT IS)
+    Connects styles to html (WHAT IT DOES). 
+    Makes the page look pretty (WHAT IT MEANS).
+  -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- 
+    tailwind cdn (WHAT IT IS).
+    what it does: lets me use easy classes (WHAT IT DOES). 
+    what it means: builds the pricing section fast (WHAT IT MEANS). 
+  -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+  <!-- 
+    Header (WHAT IT IS).
+    Holds logo and menu (WHAT IT DOES). 
+    Helps people navigate (WHAT IT MEANS). 
+  -->
+  <header class="site-header">
+    <div class="header-inner">
+      <!-- 
+        Logo Link (WHAT IT IS).
+        Goes back to home (WHAT IT DOES).
+        Shows the brand (WHAT IT MEANS).
+      -->
+      <a href="index.html" class="brand-container">
+        <img src="img/logo.svg" alt="Painz and Gainz Logo" width="40" height="40">
+        <span class="brand-text">Painz and Gainz</span>
+      </a>
+
+      <!-- 
+        Navigation (WHAT IT IS).
+        Lists page links (WHAT IT DOES).
+        Lets users jump to pages (WHAT IT MEANS).
+      -->
+      <nav id="primary-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <!-- 
+        Menu Button (WHAT IT IS).
+        Opens menu on phones (WHAT IT DOES).
+        Saves space on mobile (WHAT IT MEANS).
+      -->
+      <button type="button" class="menu-toggle" id="menu-btn" 
+              aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 
+      Page Hero (WHAT IT IS).
+      Introduces the services page (WHAT IT DOES).
+      Tells the user what they can get here (WHAT IT MEANS).
+    -->
+    <section class="hero" style="min-height: 40vh;">
+      <h1 class="brand-title">Painz and Gainz Services</h1>
+      <p>From elite strength coaching to high-intensity group classes, we provide the tools you need to transform your physique.</p>
+    </section>
+
+    <!-- 
+      Services Grid (WHAT IT IS).
+      Lists the specific gym offers (WHAT IT DOES).
+      Provides a menu of services (WHAT IT MEANS).
+    -->
+    <section class="services-grid">
+      <!-- Card 1 -->
+      <article class="service-card">
+        <svg class="service-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#d32f2f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18h12"></path><path d="M12 12V6"></path><path d="M12 12l-4-4"></path><path d="M12 12l4-4"></path><rect x="3" y="12" width="18" height="8" rx="2"></rect></svg>
+        <h3>Personal Training</h3>
+        <p>One on one coaching for your goals.</p>
+        <span class="price">$60 / session</span>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="service-card">
+        <svg class="service-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#d32f2f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+        <h3>Powerlifting</h3>
+        <p>Learn how to lift heavy and safely.</p>
+        <span class="price">$80 / session</span>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="service-card">
+        <svg class="service-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#d32f2f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+        <h3>Meal Plans</h3>
+        <p>Custom food guides for your body.</p>
+        <span class="price">$50 / plan</span>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="service-card">
+        <svg class="service-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#d32f2f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+        <h3>HIIT Classes</h3>
+        <p>Fast workouts to burn fat.</p>
+        <span class="price">$15 / class</span>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="service-card">
+        <svg class="service-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#d32f2f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+        <h3>Recovery Room</h3>
+        <p>Sauna and massage tools.</p>
+        <span class="price">Free for members</span>
+      </article>
+
+      <!-- Card 6 -->
+      <article class="service-card">
+        <svg class="service-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#d32f2f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+        <h3>Company Plans</h3>
+        <p>Wellness packages for offices.</p>
+        <span class="price">Call for quote</span>
+      </article>
+    </section>
+
+    <!-- 
+      Tailwind Section (WHAT IT IS).
+      Shows a pricing table (WHAT IT DOES).
+      Lets users pick a plan (WHAT IT MEANS).
+    -->
+    <!-- TAILWIND SECTION -->
+    <section class="bg-slate-100 py-12 px-4">
+      <div class="max-w-5xl mx-auto text-center mb-8">
+        <h2 class="text-3xl font-bold text-gray-800 mb-2">Memberships</h2>
+        <p class="text-gray-600">Pick the plan that works for you.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        <!-- Basic Plan -->
+        <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm hover:shadow-lg transition-shadow duration-300">
+          <h3 class="text-xl font-bold mb-2">Basic</h3>
+          <p class="text-gray-500 mb-4">Just the basics.</p>
+          <div class="text-3xl font-bold mb-6">$29<span class="text-base font-normal">/mo</span></div>
+          <ul class="text-left mb-6 space-y-2">
+            <li>✔ Gym access</li>
+            <li>✔ Locker room</li>
+          </ul>
+          <a href="contact.html" class="block text-center py-2 px-4 bg-gray-800 text-white rounded hover:bg-gray-700 transition-colors">Join</a>
+        </div>
+
+        <!-- Pro Plan -->
+        <div class="bg-white p-6 rounded-xl border-2 border-red-600 shadow-md transform md:scale-105">
+          <h3 class="text-xl font-bold mb-2">Pro</h3>
+          <p class="text-gray-500 mb-4">For serious athletes.</p>
+          <div class="text-3xl font-bold mb-6">$59<span class="text-base font-normal">/mo</span></div>
+          <ul class="text-left mb-6 space-y-2">
+            <li>✔ All basic features</li>
+            <li>✔ Recovery room</li>
+            <li>✔ Guest passes</li>
+          </ul>
+          <a href="contact.html" class="block text-center py-2 px-4 bg-red-600 text-white rounded hover:bg-red-700 transition-colors">Join Pro</a>
+        </div>
+
+        <!-- Elite Plan -->
+        <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm hover:shadow-lg transition-shadow duration-300">
+          <h3 class="text-xl font-bold mb-2">Elite</h3>
+          <p class="text-gray-500 mb-4">The full experience.</p>
+          <div class="text-3xl font-bold mb-6">$99<span class="text-base font-normal">/mo</span></div>
+          <ul class="text-left mb-6 space-y-2">
+            <li>✔ All pro features</li>
+            <li>✔ Priority access</li>
+            <li>✔ Monthly PT session</li>
+          </ul>
+          <a href="contact.html" class="block text-center py-2 px-4 bg-gray-800 text-white rounded hover:bg-gray-700 transition-colors">Join Elite</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 
+      Final Call to Action (WHAT IT IS).
+      Links to contact page (WHAT IT DOES).
+      Asks user to sign up (WHAT IT MEANS).
+    -->
+    <section class="hero" style="min-height: 30vh; background-color: #212121; color: #fff;">
+      <h2 style="color: #fff;">Ready to start?</h2>
+      <p style="color: #ccc;">Contact us to join the gym today.</p>
+      <a href="contact.html" class="btn btn-primary">Contact Us</a>
+    </section>
+  </main>
+
+  <!-- 
+    Footer (WHAT IT IS).
+    Shows copyright (WHAT IT DOES).
+    Ends the page (WHAT IT MEANS).
+  -->
+  <footer class="site-footer">
+    <div class="footer-inner" style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 10px;">
+      <p>&copy; 2026 Painz and Gainz Gym. All rights reserved.</p>
+      <!-- 
+        what it is: contact summary. 
+        what it does: shows email and phone in footer. 
+        what it means: lets users reach out without leaving the page. 
+      -->
+      <p style="font-size: 0.9rem; opacity: 0.8;">
+        Email: <a href="mailto:mdh2963@email.vccs.edu" style="color: #fff;">mdh2963@email.vccs.edu</a> | 
+        Phone: <a href="tel:+12813308004" style="color: #fff;">281-330-8004</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

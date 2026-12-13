@@ -1,0 +1,328 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:wght@700;800&display=swap");
+
+/* =====================================================================
+   Color palette
+   bg:       #ffffff   (White)
+   surface:  #f8f9fa   (Light grey)
+   text:     #1a1a1a   (Near black)
+   primary:  #d32f2f   (Power red)
+   accent:   #212121   (Dark charcoal)
+   ===================================================================== */
+
+*, *::before, *::after { 
+  box-sizing: border-box; 
+}
+
+/* Animations (WHAT IT IS). 
+   Adds a fade-in effect (WHAT IT DOES). 
+   Makes the site feel smooth and professional (WHAT IT MEANS). */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif !important;
+  color: #1a1a1a;
+  background-color: #ffffff;
+  line-height: 1.6;
+  animation: fadeIn 0.8s ease-out;
+}
+
+/* Back to Top Button (WHAT IT IS). 
+   Fixed button to jump to top (WHAT IT DOES). 
+   Saves user from scrolling back up (WHAT IT MEANS). */
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 40px;
+  height: 40px;
+  background: #d32f2f;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.back-to-top.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.back-to-top:hover {
+  background: #b71c1c;
+  transform: scale(1.1);
+}
+
+/* Hierarchy for headings (WHAT IT IS).
+   Uses clamp for fluid sizes (WHAT IT DOES).
+   This Makes text fit any screen (WHAT IT MEANS). */
+h1, h2, h3 { 
+  font-family: "Playfair Display", Georgia, serif !important; 
+  line-height: 1.1; 
+  margin: 0;
+}
+
+h1 { font-size: clamp(2.5rem, 6vw, 4rem) !important; }
+h2 { font-size: clamp(1.5rem, 3vw, 2.25rem) !important; color: #d32f2f; }
+h3 { font-size: 1.17em !important; }
+p { font-size: clamp(1rem, 1.2vw, 1.125rem); max-width: 65ch; }
+
+img { max-width: 100%; height: auto; display: block; }
+
+/* Buttons (WHAT IT IS).
+   Styles the action buttons (WHAT IT DOES).
+   Provides visual feedback with interaction (WHAT IT MEANS). */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #d32f2f;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: #b71c1c;
+}
+
+.btn-secondary {
+  background-color: #212121;
+  color: #fff;
+}
+
+.btn-secondary:hover {
+  background-color: #000;
+}
+
+/* Header (WHAT IT IS).
+   Sticky top navigation (WHAT IT DOES).
+   Shows when scrolling (WHAT IT MEANS). */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #fff;
+  border-bottom: 2px solid #d32f2f;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px 20px;
+}
+
+.brand-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #1a1a1a;
+}
+
+.brand-text {
+  font-size: 1.5rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+#primary-nav {
+  display: flex;
+  gap: 20px;
+}
+
+#primary-nav a {
+  text-decoration: none;
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+#primary-nav a:hover {
+  color: #d32f2f;
+}
+
+/* Hero (WHAT IT IS).
+   Intro section (WHAT IT DOES).
+   Makes a strong first impression (WHAT IT MEANS). */
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 80vh;
+  padding: 40px 20px;
+  background-color: #f8f9fa;
+}
+
+.hero h1 { margin-bottom: 1rem; }
+.hero p { margin: 0 auto 2rem auto; }
+.hero-btns { display: flex; gap: 15px; justify-content: center; }
+
+/* Grid (WHAT IT IS).
+   Layout for feature cards (WHAT IT DOES).
+   Organizes the information in a clean way (WHAT IT MEANS). */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.card:hover { transform: translateY(-5px); }
+
+/* Services Grid (WHAT IT IS).
+   Layout for the service cards (WHAT IT DOES).
+   Ensures a responsive grid that adapts to screen size (WHAT IT MEANS). */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.service-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Gallery Grid (WHAT IT IS).
+   Layout for the photo showcase (WHAT IT DOES).
+   Creates an equal-sized responsive photo wall (WHAT IT MEANS). */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+/* Media Sections (WHAT IT IS). 
+   Styles the container for video and audio (WHAT IT DOES). 
+   Ensures the players are centered and clean (WHAT IT MEANS). */
+.media-section {
+  padding: 60px 20px;
+  background-color: #f8f9fa;
+  text-align: center;
+}
+
+.media-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.media-container figcaption {
+  margin-top: 15px;
+  font-style: italic;
+  color: #666;
+}
+
+
+
+/* Footer (WHAT IT IS).
+   Bottom area where copyright and links are shown (WHAT IT DOES).
+   Shows copyright and basic links (WHAT IT MEANS). */
+.site-footer {
+  background: #212121;
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Accessibility (WHAT IT IS).
+   Focus rings (WHAT IT DOES).
+   Helps keyboard users navigate (WHAT IT MEANS). */
+:focus-visible {
+  outline: 3px solid #d32f2f;
+  outline-offset: 3px;
+}
+
+/* Mobile Nav (WHAT IT IS).
+   Hamburger menu for phones (WHAT IT DOES).
+   Saves screen space (WHAT IT MEANS). */
+.menu-toggle { 
+  display: none; 
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+@media (max-width: 767px) {
+  .menu-toggle { display: block; }
+  #primary-nav {
+    position: fixed; 
+    top: 60px; right: 0; bottom: 0;
+    width: 250px; 
+    background: #fff;
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-shadow: -5px 0 10px rgba(0,0,0,0.1);
+    z-index: 999;
+  }
+  body.menu-open #primary-nav { transform: translateX(0); }
+}
+
+/* Reduced Motion (WHAT IT IS).
+   Stops movement (WHAT IT DOES).
+   Prevents nausea for the user (WHAT IT MEANS). */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
